@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Science Adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>⚡ Science Quest: The Elemental Journey ⚡</h2>
+<p id="storyText"></p>
+
+<div class="holoBox" id="hologramArea">
+    <!-- Hologram simulation -->
+    <div class="floating-label">Interactive 3D Model Placeholder</div>
+</div>
+
+<h3 id="levelTitle"></h3>
+<p id="levelExplanation"></p>
+
+<div id="challengeBox">
+    <p id="challengeQuestion"></p>
+    <input id="userAnswer" placeholder="Your Answer">
+    <button onclick="submitAnswer()">Submit</button>
+</div>
+
+<h3>Upload/Scan Science Image</h3>
+<input type="file" id="imageInput" accept="image/*" onchange="scanImage()">
+
+<p id="scanResult"></p>
+
+<button onclick="nextLevel()">Next Level</button>
+
+<script src="course.js"></script>
+</body>
+</html>
